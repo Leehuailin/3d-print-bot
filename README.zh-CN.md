@@ -18,8 +18,8 @@
 
 ## 演示
 
-一分钟演示提交与排队流程：[在 YouTube 观看](https://www.youtube.com/watch?v=J9FvcuaOsLs)
-（[English version](https://www.youtube.com/watch?v=-Yk1Fmhjr-Q)）。
+一分钟演示提交与排队流程：[在 YouTube 观看](https://www.youtube.com/watch?v=jebYgaO5MPY)
+（[English version](https://www.youtube.com/watch?v=j3UnyEOwinw)）。
 模拟界面演示带旁白，非真实录屏。
 
 ## 功能
