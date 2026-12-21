@@ -26,6 +26,13 @@ structured queue inside Discord:
 There is no database. Queue state is stored in the card message itself and
 updated through button interactions.
 
+## Demo
+
+A one-minute walkthrough of the submission and queue workflow:
+[watch on YouTube](https://www.youtube.com/watch?v=-Yk1Fmhjr-Q)
+([中文版](https://www.youtube.com/watch?v=J9FvcuaOsLs)).
+Simulated UI walkthrough with narration, not a screen recording.
+
 ## Features
 
 - `/print` slash command with a required model-file attachment

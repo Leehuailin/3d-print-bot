@@ -16,6 +16,12 @@
 
 系统不使用数据库，队列状态保存在卡片消息本身，通过按钮交互更新。
 
+## 演示
+
+一分钟演示提交与排队流程：[在 YouTube 观看](https://www.youtube.com/watch?v=J9FvcuaOsLs)
+（[English version](https://www.youtube.com/watch?v=-Yk1Fmhjr-Q)）。
+模拟界面演示带旁白，非真实录屏。
+
 ## 功能
 
 - `/print` 斜杠命令，模型文件为必填附件
